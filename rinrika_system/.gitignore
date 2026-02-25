@@ -1,0 +1,26 @@
+# APIキー・認証情報
+.env
+
+# 生成されたデータファイル
+output/
+results.csv
+x_post_history.json
+note_post_history.json
+scheduled_posts.json
+used_themes.txt
+
+# エラー時のスクリーンショット
+note_error_*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
